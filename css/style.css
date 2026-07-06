@@ -1,0 +1,231 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 10px 0 0 0;
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Styles du Formulaire d'Inscription */
+.bloc-formulaire {
+    background: white;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.groupe-input {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.groupe-input input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.trois-colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.champ-nombre {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.champ-nombre label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.champ-nombre input {
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.champ-nombre input[readonly] {
+    background-color: #e9ecef;
+    font-weight: bold;
+    color: #495057;
+}
+
+/* Reste de la Boutique */
+.panier-statut {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.panier-statut:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+#compteur-panier {
+    color: #ffd700;
+    font-size: 1.2rem;
+    padding: 0 5px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #007bff;
+    font-size: 2rem;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.barre-classes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-classe {
+    background-color: #ffffff;
+    border: 2px solid #007bff;
+    color: #007bff;
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-classe:hover, .btn-classe.active {
+    background-color: #007bff;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,123,255,0.3);
+}
+
+.grid-semaines {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.carte-semaine {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border: 1px solid #eef0f2;
+    transition: transform 0.2s;
+    text-align: center;
+}
+
+.carte-semaine:hover {
+    transform: translateY(-5px);
+}
+
+.carte-semaine h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.prix {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #e74c3c;
+    margin: 15px 0;
+}
+
+.btn-acheter {
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.bloc-cours-visible {
+    background-color: #ffffff;
+    border-left: 5px solid #28a745;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-top: 40px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.bloc-caisse-vide {
+    color: #888;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.btn-telecharger {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background 0.2s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARSENE ÉDUCATION - Boutique Personnalisée</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- ICI : On importe la bibliothèque magique pour générer du vrai Word (.docx) -->
+    <script src="https://unpkg.com/docx@8.5.0/build/index.js"></script>
+</head>
+<body>
+
+    <!-- ZONE 1 : FORMULAIRE D'INSCRIPTION -->
+    <div id="zone-inscription" class="container">
+        <div class="bloc-formulaire">
+            <h2>👋 Bienvenue sur ARSENE ÉDUCATION</h2>
+            <p>Veuillez personnaliser votre profil pour adapter vos futures fiches pédagogiques.</p>
+            
+            <form id="form-inscription" onsubmit="return false;">
+                <div class="groupe-input">
+                    <input type="text" id="ins-nom" placeholder="Votre Nom" required>
+                    <input type="text" id="ins-prenom" placeholder="Votre Prénom" required>
+                </div>
+                <div class="groupe-input">
+                    <input type="text" id="ins-ecole" placeholder="Nom de l'école" required>
+                </div>
+                <div class="groupe-input trois-colonnes">
+                    <div class="champ-nombre">
+                        <label>Garçons (G)</label>
+                        <input type="number" id="ins-g" min="0" value="0" required>
+                    </div>
+                    <div class="champ-nombre">
+                        <label>Filles (F)</label>
+                        <input type="number" id="ins-f" min="0" value="0" required>
+                    </div>
+                    <div class="champ-nombre">
+                        <label>Total (T)</label>
+                        <input type="number" id="ins-t" readonly value="0">
+                    </div>
+                </div>
+                <button type="submit" class="btn-telecharger" style="background-color: #007bff; border: none; cursor: pointer; width: 100%;">
+                    Créer mon espace & personnaliser mes fiches 🚀
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ZONE 2 : LE SITE PRINCIPAL -->
+    <div id="site-principal" style="display: none;">
+        <header>
+            <h1>ARSENE ÉDUCATION</h1>
+            <p id="message-bienvenue">Ravi de vous revoir !</p>
+            <button class="panier-statut" id="btn-ouvrir-panier">
+                🛒 Mon Panier : <span id="compteur-panier">0</span> fiches (Payer)
+            </button>
+        </header>
+
+        <main class="container">
+            <nav class="barre-classes">
+                <button class="btn-classe" data-classe="CP1">CP1</button>
+                <button class="btn-classe" data-classe="CP2">CP2</button>
+                <button class="btn-classe" data-classe="CE1">CE1</button>
+                <button class="btn-classe" data-classe="CE2">CE2</button>
+                <button class="btn-classe active" data-classe="CM1">CM1</button>
+                <button class="btn-classe" data-classe="CM2">CM2</button>
+            </nav>
+
+            <h2 id="titre-programme">Programme CM1</h2>
+            <p class="subtitle">Prix par semaine : 1 000 FCFA</p>
+
+            <div class="grid-semaines" id="grille-semaines"></div>
+        </main>
+
+        <div id="zone-caisse" class="container"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
